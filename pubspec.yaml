@@ -1,0 +1,55 @@
+name: supermarket_app
+description: "Application de gestion de supermarché - Stocks, Admin, Employés, Livreurs, Clients (Supabase)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # ... vos autres packages existants (provider, etc.) ...
+
+  pdf: ^3.10.8
+  printing: ^5.13.0
+
+  cupertino_icons: ^1.0.6
+   
+
+  # Supabase (auth + base de données Postgres + realtime)
+  supabase_flutter: ^2.8.0
+
+  # State management
+  provider: ^6.1.2
+
+  # UI & utils
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  fl_chart: ^0.69.0
+  uuid: ^4.5.1
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.jpeg"
+  min_sdk_android: 21
+
+flutter_native_splash:
+  # Utilisation en plein écran pour la majorité des téléphones
+  background_image: "assets/tap.jpeg"
+  
+  # Android 12+ force un format différent (cercle au centre), on adapte la couleur de fond
+  android_12:
+    color: "#042514" 
+    image: "assets/tap.jpeg"
