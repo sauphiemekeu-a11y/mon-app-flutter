@@ -13,7 +13,7 @@ class _ChatScreenState extends State<ChatScreen> {
   final TextEditingController _controller = TextEditingController();
   
   // 🔑 REMPLACEZ CECI PAR VOTRE CLÉ OPENAI (Elle commence par sk-...)
-  static const String _apiKey = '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';
+  static const String _apiKey = 'MA_CLE_API_ICI';
   
   // Historique des messages pour le contexte
   final List<Map<String, String>> messages = [
